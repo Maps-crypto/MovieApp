@@ -1,0 +1,6 @@
+{
+  "name": "CineSphere",
+  "description": "An immersive, AI-powered movie discovery and watchlist platform with personalized recommendations, global accessibility, and optimized performance.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["AI Recommendations", "Offline Support", "Multi-language"]
+}
